@@ -1,0 +1,102 @@
+Windows PowerShell 5.1
+Copyright (C) Microsoft Corporation. All rights reserved.
+
+PS C:\Users\shree\OneDrive\Desktop\Assignment 2> python Q1.py
+Value: 5
+<class 'int'>
+140712192681360
+PS C:\Users\shree\OneDrive\Desktop\Assignment 2> python Q2.py
+140712170792496
+140712170792496
+2511877765888
+2511877881408
+PS C:\Users\shree\OneDrive\Desktop\Assignment 2> python Q3.py
+140712141760048
+140712141760368
+PS C:\Users\shree\OneDrive\Desktop\Assignment 2> python Q3.py
+140712171054640
+140712171054640
+PS C:\Users\shree\OneDrive\Desktop\Assignment 2> python Q4.py
+28
+PS C:\Users\shree\OneDrive\Desktop\Assignment 2> python Q4.py
+28
+24
+104
+PS C:\Users\shree\OneDrive\Desktop\Assignment 2> python Q4.py
+28
+24
+104
+46
+PS C:\Users\shree\OneDrive\Desktop\Assignment 2> python Q5.py
+True
+PS C:\Users\shree\OneDrive\Desktop\Assignment 2> python Q6.py
+10
+Traceback (most recent call last):
+  File "C:\Users\shree\OneDrive\Desktop\Assignment 2\Q6.py", line 1, in <module>
+    a = int (input(10))
+ValueError: invalid literal for int() with base 10: ''
+PS C:\Users\shree\OneDrive\Desktop\Assignment 2> python Q6.py
+10
+Traceback (most recent call last):
+  File "C:\Users\shree\OneDrive\Desktop\Assignment 2\Q6.py", line 1, in <module>
+    a = int (input(10))
+ValueError: invalid literal for int() with base 10: ''
+PS C:\Users\shree\OneDrive\Desktop\Assignment 2> python Q6.py
+enter value for a: 10
+enter value for b: 5
+addition of a & b is:  15
+subtraction of a & b is:  5
+multiplication of a & b is:  50
+division of a & b is:  2.0
+PS C:\Users\shree\OneDrive\Desktop\Assignment 2> python Q6.py
+enter value for a: 20
+enter value for b: 5
+enter value for b: 20.8
+enter value for b: 5.9
+addition of a & b is:  25
+subtraction of a & b is:  15
+multiplication of a & b is:  100
+division of a & b is:  4.0
+addition of x & y is:  26.700000000000003
+subtraction of x & y is:  14.9
+multiplication of x & y is:  122.72000000000001
+division of x & y is:  3.5254237288135593
+PS C:\Users\shree\OneDrive\Desktop\Assignment 2> python Q6.py
+enter value for a: 30
+enter value for b: 15
+enter value for x: 16.9
+enter value for y: 11.25
+addition of a & b is:  45
+subtraction of a & b is:  15
+multiplication of a & b is:  450
+division of a & b is:  2.0
+addition of x & y is:  28.15
+subtraction of x & y is:  5.649999999999999
+multiplication of x & y is:  190.12499999999997
+division of x & y is:  1.5022222222222221
+PS C:\Users\shree\OneDrive\Desktop\Assignment 2> python Q7.py
+enter a number: 10
+10
+<class 'int'>
+PS C:\Users\shree\OneDrive\Desktop\Assignment 2> python Q7.py
+enter a name: shri
+shri
+<class 'str'>
+PS C:\Users\shree\OneDrive\Desktop\Assignment 2> python Q8.py
+enter number: 10
+<class 'str'>
+PS C:\Users\shree\OneDrive\Desktop\Assignment 2> python Q9.py
+enter your name: shri
+Traceback (most recent call last):
+  File "C:\Users\shree\OneDrive\Desktop\Assignment 2\Q9.py", line 2, in <module>
+    b = int (input ("enter your age: " +1))
+                    ~~~~~~~~~~~~~~~~~~~^~
+TypeError: can only concatenate str (not "int") to str
+PS C:\Users\shree\OneDrive\Desktop\Assignment 2> python Q9.py
+enter your name: shree
+enter your age: 34
+hello shree you will turn 35 next year
+PS C:\Users\shree\OneDrive\Desktop\Assignment 2> python Q10.py
+1020
+30
+PS C:\Users\shree\OneDrive\Desktop\Assignment 2>
