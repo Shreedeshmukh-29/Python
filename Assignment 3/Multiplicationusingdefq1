@@ -1,0 +1,12 @@
+def Multiplication (a,b):
+    result = a*b
+    return result
+
+def main():
+    x = int(input("Enyter fisrt Number:"))
+    y = int(input("Enter second Number:"))
+    Ans = Multiplication(x,y)
+    print("Multiplication is:",Ans)
+
+if __name__=="__main__":
+    main()
