@@ -1,0 +1,11 @@
+def main():
+
+    no = int (input("Enter the Number:"))
+
+    #print(*range(1,no+1))
+
+    for i in range (1,no+1):
+        print(i)
+
+if __name__ == "__main__":
+    main()
